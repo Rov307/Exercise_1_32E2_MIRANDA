@@ -1,0 +1,6 @@
+@Exercise_1_32E2_MIRANDA_HostAddress = http://localhost:5178
+
+GET {{Exercise_1_32E2_MIRANDA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
